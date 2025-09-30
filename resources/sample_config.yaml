@@ -1,0 +1,66 @@
+poi_types:
+  - name: Museum
+    attributes: [entry_fee, highlight]
+  - name: Park
+    attributes: [size, has_playground]
+  - name: Restaurant
+    attributes: [cuisine, michelin_stars]
+
+pois:
+  - id: 1
+    name: National Art Gallery
+    type: Museum
+    location: [120, 340]
+    attributes:
+      entry_fee: 25
+      highlight: Impressionist Wing
+  - id: 2
+    name: Greenbelt Park
+    type: Park
+    location: [480, 260]
+    attributes:
+      size: large
+      has_playground: true
+  - id: 3
+    name: Sunrise Bistro
+    type: Restaurant
+    location: [512, 488]
+    attributes:
+      cuisine: fusion
+      michelin_stars: 1
+  - id: 4
+    name: Riverside Walk
+    type: Park
+    location: [600, 500]
+    attributes:
+      size: medium
+      has_playground: false
+
+visitors:
+  - id: 1
+    name: Alice Chen
+    nationality: Singaporean
+    visits:
+      - poi_id: 1
+        date: 03/03/2024
+        rating: 9
+      - poi_id: 2
+        date: 04/03/2024
+        rating: 8
+  - id: 2
+    name: Malik Rahman
+    nationality: Emirati
+    visits:
+      - poi_id: 2
+        date: 05/03/2024
+        rating: 7
+      - poi_id: 3
+        date: 06/03/2024
+        rating: 9
+  - id: 3
+    name: Sofia Rossi
+    nationality: Italian
+    visits:
+      - poi_id: 1
+        date: 02/03/2024
+        rating: 10
